@@ -79,3 +79,9 @@ CREATE TABLE IF NOT EXISTS configuracion (
 INSERT INTO configuracion (nombre_negocio, moneda, zona_horaria)
 SELECT 'Mi Boutique', 'S/', 'America/Lima'
 WHERE NOT EXISTS (SELECT 1 FROM configuracion);
+
+-- Columnas que la aplicación usa y que faltaban en el esquema
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS activo BOOLEAN DEFAULT TRUE;
+ALTER TABLE configuracion ADD COLUMN IF NOT EXISTS ruc VARCHAR(20);
+ALTER TABLE configuracion ADD COLUMN IF NOT EXISTS email VARCHAR(100);
+ALTER TABLE proveedores ADD COLUMN IF NOT EXISTS created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP;
