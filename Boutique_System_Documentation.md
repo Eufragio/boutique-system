@@ -115,7 +115,7 @@ El sistema viene pre-configurado mediante script con una cuenta maestra con priv
 
 <div class="highlight">
 <strong>Usuario Correo:</strong> <code>admin@boutique.com</code><br>
-<strong>Contraseña:</strong> <code>admin123</code><br>
+<strong>Contraseña:</strong> la definida en la variable <code>ADMIN_PASSWORD</code> antes de ejecutar <code>npm run init-db</code><br>
 <strong>Rol Asignado:</strong> Administrador (Acceso Total)
 </div>
 

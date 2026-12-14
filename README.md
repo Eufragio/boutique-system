@@ -63,9 +63,16 @@ npm run dev
 
 Abrí `http://localhost:3000`.
 
-**Credenciales por defecto:** `admin@boutique.com` / `admin123`
+**Usuario admin:** `admin@boutique.com`. La contraseña es la que definas en `ADMIN_PASSWORD` antes de ejecutar `init-db`; sin esa variable no se crea el admin.
 
-> Cambiá la contraseña del admin después del primer login.
+### Variables para producción
+
+| Variable | Para qué |
+|----------|----------|
+| `NODE_ENV=production` | Activa las validaciones de producción |
+| `SESSION_SECRET` | Obligatoria en producción: texto largo y aleatorio |
+| `ADMIN_PASSWORD` | Contraseña inicial del admin |
+| `DB_SSL=true` | Solo si la base exige SSL (ej. Neon) |
 
 ## Estructura del Proyecto
 

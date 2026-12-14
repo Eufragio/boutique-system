@@ -43,6 +43,10 @@ app.use(express.urlencoded({extended: false}));
 app.use(express.json());
 
 // Configuración de Sesión
+if (process.env.NODE_ENV === 'production' && !process.env.SESSION_SECRET) {
+    throw new Error('Falta SESSION_SECRET: es obligatoria en producción');
+}
+
 app.use(session({
     secret: process.env.SESSION_SECRET || 'dev-secret-change-in-production',
     resave: false,

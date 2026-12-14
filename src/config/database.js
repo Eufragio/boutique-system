@@ -8,6 +8,8 @@ const pool = new Pool({
     database: process.env.DB_NAME,
     password: process.env.DB_PASSWORD,
     port: process.env.DB_PORT,
+    // Las bases administradas (ej. Neon) exigen SSL; en local queda desactivado
+    ssl: process.env.DB_SSL === 'true',
 });
 
 // Probamos la conexión al iniciar
