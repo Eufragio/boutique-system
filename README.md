@@ -7,6 +7,8 @@
 
 Sistema web de gestión integral para tiendas boutique — ventas, inventario, caja, compras y reportes desde una sola interfaz.
 
+**Demo en vivo:** https://boutique-system-jue8.onrender.com — plan gratuito: la primera carga puede tardar alrededor de un minuto.
+
 ## Stack
 
 | Capa | Tecnología |
