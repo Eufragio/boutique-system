@@ -67,8 +67,8 @@ app.use(async (req, res, next) => {
 
     let shopConfig = { 
         nombre_negocio: 'Boutique System', 
-        moneda: '$',
-        zona_horaria: 'America/Lima' 
+        moneda: 'L',
+        zona_horaria: 'America/Tegucigalpa' 
     };
 
     try {
@@ -91,7 +91,7 @@ app.use(async (req, res, next) => {
     };
 
     res.locals.formatDateShort = (date) => {
-        return new Date(date).toLocaleDateString('es-PE', {
+        return new Date(date).toLocaleDateString('es-HN', {
             day: '2-digit', month: '2-digit', year: 'numeric', timeZone: shopConfig.zona_horaria
         });
     };

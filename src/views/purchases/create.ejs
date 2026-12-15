@@ -77,7 +77,7 @@
                         <div class="card-body text-center p-4">
                             <h6 style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.7);margin-bottom:0.5rem;">Total a Pagar</h6>
                             <div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;line-height:1;color:#fff;">
-                                <%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %> <span id="totalGeneral">0.00</span>
+                                <%= typeof shop !== 'undefined' ? shop.moneda : 'L' %> <span id="totalGeneral">0.00</span>
                             </div>
                         </div>
                     </div>
@@ -192,12 +192,12 @@
                         </td>
                         <td>
                             <div class="input-group input-group-sm justify-content-end">
-                                <span class="input-group-text bg-white border-end-0 text-muted" style="border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %></span>
+                                <span class="input-group-text bg-white border-end-0 text-muted" style="border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'L' %></span>
                                 <input type="number" class="form-control form-control-sm text-end border-start-0" style="max-width:80px;border-color:#EEE4E1;padding-left:0;" value="${item.costo}" min="0" step="0.01" onchange="updateItem(${index}, 'costo', this.value)">
                             </div>
                         </td>
                         <td class="text-end">
-                            <span style="font-family:'Inter',sans-serif;font-weight:700;color:var(--primary);"><%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %> ${item.subtotal.toFixed(2)}</span>
+                            <span style="font-family:'Inter',sans-serif;font-weight:700;color:var(--primary);"><%= typeof shop !== 'undefined' ? shop.moneda : 'L' %> ${item.subtotal.toFixed(2)}</span>
                         </td>
                         <td class="text-center">
                             <button class="btn btn-sm" style="color:var(--danger);background:rgba(192,97,111,0.1);border-radius:8px;" onclick="removeItem(${index})" title="Quitar">

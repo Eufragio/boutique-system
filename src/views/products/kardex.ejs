@@ -112,7 +112,7 @@
                                     <tr>
                                         <td>
                                             <div class="fw-bold" style="font-size:0.83rem;color:var(--text-primary);"><%= formatDateShort(m.fecha) %></div>
-                                            <small style="color:var(--text-muted);font-size:0.7rem;"><%= new Date(m.fecha).toLocaleTimeString('es-PE', {hour:'2-digit', minute:'2-digit'}) %></small>
+                                            <small style="color:var(--text-muted);font-size:0.7rem;"><%= new Date(m.fecha).toLocaleTimeString('es-HN', {hour:'2-digit', minute:'2-digit'}) %></small>
                                         </td>
                                         <td>
                                             <% if (m.tipo_movimiento === 'COMPRA') { %>

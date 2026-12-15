@@ -1,9 +1,9 @@
 // src/config/globalConfig.js
 require('dotenv').config();
 
-const locale = process.env.APP_LOCALE || 'es-PE';
-const timeZone = process.env.APP_TIMEZONE || 'America/Lima';
-const currency = process.env.APP_CURRENCY || 'PEN';
+const locale = process.env.APP_LOCALE || 'es-HN';
+const timeZone = process.env.APP_TIMEZONE || 'America/Tegucigalpa';
+const currency = process.env.APP_CURRENCY || 'HNL';
 
 const config = {
     locale,

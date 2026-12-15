@@ -32,7 +32,7 @@
                                 <input type="text" name="descripcion" class="form-control" placeholder="Ej: Pago de Luz, Almuerzo..." required>
                             </div>
                             <div class="mb-3">
-                                <label class="form-label small fw-bold">Monto (<%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %>)</label>
+                                <label class="form-label small fw-bold">Monto (<%= typeof shop !== 'undefined' ? shop.moneda : 'L' %>)</label>
                                 <input type="number" name="monto" class="form-control" step="0.10" min="0.10" placeholder="0.00" required>
                             </div>
                             <button type="submit" class="btn btn-rose-danger w-100 fw-bold">Registrar Gasto</button>
@@ -63,7 +63,7 @@
                                 <% } else { %>
                                     <% gastos.forEach(g => { %>
                                         <tr>
-                                            <td><small class="text-muted"><%= new Date(g.fecha).toLocaleTimeString('es-PE', {hour:'2-digit', minute:'2-digit'}) %></small></td>
+                                            <td><small class="text-muted"><%= new Date(g.fecha).toLocaleTimeString('es-HN', {hour:'2-digit', minute:'2-digit'}) %></small></td>
                                             <td class="fw-bold text-dark"><%= g.descripcion %></td>
                                             <td><span class="badge bg-light text-dark border"><%= g.usuario_nombre %></span></td>
                                             <td class="text-end text-danger fw-bold">- <%= formatCurrency(g.monto) %></td>

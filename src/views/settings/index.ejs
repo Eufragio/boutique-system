@@ -154,6 +154,7 @@
                                         <div class="col-md-6">
                                             <label class="form-label">Zona Horaria</label>
                                             <select name="zona_horaria" class="form-select">
+                                                <option value="America/Tegucigalpa"                 <%= config.zona_horaria === 'America/Tegucigalpa'                 ? 'selected' : '' %>>Honduras (Tegucigalpa)</option>
                                                 <option value="America/Lima"                       <%= config.zona_horaria === 'America/Lima'                       ? 'selected' : '' %>>Perú (Lima)</option>
                                                 <option value="America/Bogota"                     <%= config.zona_horaria === 'America/Bogota'                     ? 'selected' : '' %>>Colombia</option>
                                                 <option value="America/Mexico_City"                <%= config.zona_horaria === 'America/Mexico_City'                ? 'selected' : '' %>>México</option>

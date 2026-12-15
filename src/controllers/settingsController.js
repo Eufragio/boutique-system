@@ -10,8 +10,8 @@ const controller = {
                 direccion: '',
                 telefono: '',
                 mensaje_ticket: '',
-                moneda: '$',
-                zona_horaria: 'America/Lima',
+                moneda: 'L',
+                zona_horaria: 'America/Tegucigalpa',
                 logo_url: null
             };
             res.render('settings/index', { config });

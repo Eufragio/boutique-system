@@ -78,14 +78,14 @@
                                                 <div class="col-md-6">
                                                     <label class="form-label text-success" style="font-weight:700;">Precio de Venta</label>
                                                     <div class="input-group">
-                                                        <span class="input-group-text bg-white" style="color:var(--success);border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %></span>
+                                                        <span class="input-group-text bg-white" style="color:var(--success);border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'L' %></span>
                                                         <input type="number" name="precio" class="form-control fw-bold text-success" style="border-color:#EEE4E1;" step="0.10" min="0" required placeholder="0.00">
                                                     </div>
                                                 </div>
                                                 <div class="col-md-6">
                                                     <label class="form-label" style="color:var(--danger);font-weight:600;">Costo de Compra</label>
                                                     <div class="input-group">
-                                                        <span class="input-group-text bg-white" style="border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'S/' %></span>
+                                                        <span class="input-group-text bg-white" style="border-color:#EEE4E1;"><%= typeof shop !== 'undefined' ? shop.moneda : 'L' %></span>
                                                         <input type="number" name="precio_compra" class="form-control" style="border-color:#EEE4E1;" step="0.10" min="0" placeholder="0.00">
                                                     </div>
                                                     <div class="form-text" style="font-size:0.65rem;">Base para reporte de rentabilidad.</div>

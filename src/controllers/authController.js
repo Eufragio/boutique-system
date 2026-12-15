@@ -8,6 +8,10 @@ const controller = {
         res.render('auth/login', { layout: false, error: null });
     },
 
+    showAbout: (req, res) => {
+        res.render('auth/about', { layout: false });
+    },
+
     login: async (req, res) => {
         try {
             // El formulario envía 'usuario', pero en la BD es 'email'.

@@ -70,14 +70,14 @@ CREATE TABLE IF NOT EXISTS configuracion (
     telefono VARCHAR(20),
     mensaje_ticket TEXT,
     logo_url VARCHAR(255),
-    moneda VARCHAR(10) DEFAULT 'S/',
-    zona_horaria VARCHAR(50) DEFAULT 'America/Lima',
+    moneda VARCHAR(10) DEFAULT 'L',
+    zona_horaria VARCHAR(50) DEFAULT 'America/Tegucigalpa',
     actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
 -- Insertar configuracion por defecto
 INSERT INTO configuracion (nombre_negocio, moneda, zona_horaria)
-SELECT 'Mi Boutique', 'S/', 'America/Lima'
+SELECT 'Mi Boutique', 'L', 'America/Tegucigalpa'
 WHERE NOT EXISTS (SELECT 1 FROM configuracion);
 
 -- Columnas que la aplicación usa y que faltaban en el esquema

@@ -26,8 +26,8 @@ const Settings = {
                 data.telefono, 
                 data.mensaje, 
                 data.logo_url || null, 
-                data.moneda || '$', 
-                data.zona_horaria || 'America/Lima',
+                data.moneda || 'L', 
+                data.zona_horaria || 'America/Tegucigalpa',
                 current.id
             ];
             const { rows } = await pool.query(query, values);
@@ -44,8 +44,8 @@ const Settings = {
                 data.telefono, 
                 data.mensaje, 
                 data.logo_url,
-                data.moneda || '$',
-                data.zona_horaria || 'America/Lima'
+                data.moneda || 'L',
+                data.zona_horaria || 'America/Tegucigalpa'
             ];
             const { rows } = await pool.query(query, values);
             return rows[0];

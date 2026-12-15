@@ -48,7 +48,7 @@
                             <div class="mb-4">
                                 <label class="form-label text-muted small fw-bold text-uppercase">Fondo de Caja (Sencillo Inicial)</label>
                                 <div class="input-group input-group-lg shadow-sm rounded-3 overflow-hidden" style="border: 1px solid var(--primary-light);">
-                                    <span class="input-group-text bg-white border-0 fw-bold text-muted ps-3">S/</span>
+                                    <span class="input-group-text bg-white border-0 fw-bold text-muted ps-3"><%= typeof shop !== 'undefined' ? shop.moneda : 'L' %></span>
                                     <input type="number" name="monto_inicial" id="monto_inicial_input" class="form-control border-0 px-2 fw-semibold" step="0.10" value="0.00" required autofocus style="color:var(--primary-dark);">
                                 </div>
                                 <div class="form-text mt-2" style="font-size:0.75rem;"><i class="bi bi-info-circle me-1"></i>Cuenta detalladamente monedas y billetes presentes físicamente.</div>

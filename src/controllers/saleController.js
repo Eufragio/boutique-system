@@ -131,7 +131,7 @@ const controller = {
             ventas.forEach(v => {
                 const fila = worksheet.addRow({
                     id: v.id,
-                    fecha: new Date(v.fecha).toLocaleString('es-PE'),
+                    fecha: new Date(v.fecha).toLocaleString('es-HN'),
                     cliente: v.cliente_nombre,
                     tipo: v.tipo_comprobante.toUpperCase(),
                     metodo: v.metodo_pago,
